@@ -1,6 +1,6 @@
 #pragma once
 #include "modelo_selecionado.h"
-#define PACOTE_ID "328856e577efcd11"
+#define PACOTE_ID "bc09ee3ca4b6e80e"
 #define PARAM_COUNT 4
 inline float parametroLer(unsigned char i) { switch(i) {
 case 0: return (float)hist_max;

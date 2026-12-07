@@ -3,9 +3,9 @@
  *
  * Code generated for Simulink model 'Controlador'.
  *
- * Model version                  : 1.34
+ * Model version                  : 1.42
  * Simulink Coder version         : 8.6 (R2014a) 27-Dec-2013
- * C/C++ source code generated on : Mon Nov 16 17:54:07 2026
+ * C/C++ source code generated on : Thu Nov 26 22:26:16 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: Atmel->AVR
@@ -108,13 +108,13 @@ extern RT_MODEL_Controlador_T *const Controlador_M;
  * MATLAB hilite_system command to trace the generated code back
  * to the parent model.  For example,
  *
- * hilite_system('simulink_base_Bang_Bang/Controlador ')    - opens subsystem simulink_base_Bang_Bang/Controlador
- * hilite_system('simulink_base_Bang_Bang/Controlador /Kp') - opens and selects block Kp
+ * hilite_system('simulink_base_/Controlador ')    - opens subsystem simulink_base_/Controlador
+ * hilite_system('simulink_base_/Controlador /Kp') - opens and selects block Kp
  *
  * Here is the system hierarchy for this model
  *
- * '<Root>' : 'simulink_base_Bang_Bang'
- * '<S1>'   : 'simulink_base_Bang_Bang/Controlador '
+ * '<Root>' : 'simulink_base_'
+ * '<S1>'   : 'simulink_base_/Controlador '
  */
 #endif                                 /* RTW_HEADER_Controlador_h_ */
 

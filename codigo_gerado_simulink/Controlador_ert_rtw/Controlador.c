@@ -3,9 +3,9 @@
  *
  * Code generated for Simulink model 'Controlador'.
  *
- * Model version                  : 1.34
+ * Model version                  : 1.42
  * Simulink Coder version         : 8.6 (R2014a) 27-Dec-2013
- * C/C++ source code generated on : Mon Nov 16 17:54:07 2026
+ * C/C++ source code generated on : Thu Nov 26 22:26:16 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: Atmel->AVR
