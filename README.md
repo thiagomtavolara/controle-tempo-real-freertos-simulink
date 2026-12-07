@@ -57,7 +57,7 @@ Os comandos dos atuadores são expressos em uma escala nominal de tensão utiliz
 |---|---|
 | MATLAB/Simulink **R2014a** | Ambiente utilizado no trabalho: modelos, scripts e interface de supervisão |
 | Simulink Coder e Embedded Coder | Geração de código C com alvo `ert` |
-| Optimization Toolbox | Identificação da planta com `lsqnonlin`, quando essa etapa for utilizada |
+| System Identification Toolbox | Opcional: `teste_identificacao_toolbox.m`, que estima um modelo da planta com `tfest` e o avalia em um ensaio independente |
 | Visual Studio Code com [PlatformIO](https://platformio.org/) | Compilação e gravação do firmware |
 | Bancada e conexão USB | Execução dos ensaios físicos e comunicação com o Arduino |
 
@@ -190,7 +190,7 @@ As métricas referem-se à diferença entre as temperaturas medida e simulada. O
 
 O modelo térmico utilizado nas simulações foi identificado a partir de dois ensaios em malha aberta e reúne três parcelas de primeira ordem em paralelo com atraso equivalente. Os parâmetros, o resultado do ajuste e as figuras estão em [`dados/identificacoes/resultado_identificao_planta/`](dados/identificacoes/resultado_identificao_planta/).
 
-O pacote de referência distribuído com o projeto contém o controlador **liga-desliga**, identificado por `328856e577efcd11`. Para executar o PID, gere o código do subsistema `Controlador` do modelo `simulink_base_PID.slx`, importe, compile e grave o firmware. Uma nova importação pode alterar o identificador do pacote.
+O pacote de referência distribuído com o projeto contém o controlador **liga-desliga**, identificado por `bc09ee3ca4b6e80e`. Para executar o PID, gere o código do subsistema `Controlador` do modelo `simulink_base_PID.slx`, importe, compile e grave o firmware. Uma nova importação pode alterar o identificador do pacote.
 
 ## Organização dos arquivos
 
