@@ -181,14 +181,14 @@ Todos utilizaram período nominal de **0,2 s**, com o **cooler desligado**. A te
 
 | Ensaio | Amostras comparadas | Duração (s) | RMSE (°C) | MAE (°C) | Erro absoluto máximo (°C) |
 |---|---:|---:|---:|---:|---:|
-| PID, 28 °C, P = 4 | 294 | 58,60 | 0,039 | 0,012 | 0,306 |
-| PID, 30 °C, P = 4 | 229 | 45,60 | 0,065 | 0,027 | 0,385 |
-| PID, 30 °C, P = 3 | 172 | 34,20 | 0,077 | 0,040 | 0,334 |
-| Liga-desliga, 30 °C | 282 | 56,20 | 0,537 | 0,312 | 2,734 |
+| PID, 28 °C, P = 4 | 294 | 58,60 | 0,146 | 0,033 | 1,526 |
+| PID, 30 °C, P = 4 | 229 | 45,60 | 0,272 | 0,081 | 1,826 |
+| PID, 30 °C, P = 3 | 172 | 34,20 | 0,312 | 0,111 | 1,786 |
+| Liga-desliga, 30 °C | 282 | 56,20 | 1,013 | 0,755 | 2,381 |
 
 As métricas referem-se à diferença entre as temperaturas medida e simulada. O registro `timer2_planta_parada.csv`, disponível na mesma pasta principal, é complementar e não integra esses quatro ensaios.
 
-O modelo térmico utilizado nas simulações foi identificado a partir de dois ensaios em malha aberta e reúne três parcelas de primeira ordem em paralelo com atraso equivalente. Os parâmetros, o resultado do ajuste e as figuras estão em [`dados/identificacoes/resultado_identificao_planta/`](dados/identificacoes/resultado_identificao_planta/).
+O modelo térmico utilizado no Simulink reúne três parcelas de primeira ordem em paralelo. Seus ganhos e constantes de tempo foram obtidos a partir de dois ensaios em malha aberta. Para a simulação, cada parcela foi discretizada por retenção de ordem zero (ZOH), com período de amostragem de 0,2 s. Os parâmetros e os resultados do ajuste original estão em [`dados/identificacoes/resultado_identificao_planta/`](dados/identificacoes/resultado_identificao_planta/).
 
 O pacote de referência distribuído com o projeto contém o controlador **liga-desliga**, identificado por `bc09ee3ca4b6e80e`. Para executar o PID, gere o código do subsistema `Controlador` do modelo `simulink_base_PID.slx`, importe, compile e grave o firmware. Uma nova importação pode alterar o identificador do pacote.
 
